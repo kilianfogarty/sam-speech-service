@@ -3,3 +3,6 @@
 # Second one to test latency of response of both TTS and STT because Dr. Khairif will probably ask. 
 # Another to compare how well it transcribes an audio file to our interpretation by hand of the audio file
 # Some way to test the audio output? Maybe output MP3 of the chat log and have the STT service verify?
+
+# Thinking of the demo: either a CLI tool stored in scripts or we'll have to create a web app. A web app is more visually appealing
+# But also more work. I think a CLI tool using Python and argparse is ideal for simplicity
