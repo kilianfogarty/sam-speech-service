@@ -1,0 +1,1 @@
+Details how to Deploy on SHEPS locally

@@ -1,0 +1,1 @@
+For the unit/ integration tests plus scripts, keep the audio files and text samples here to follow DRY principles.
