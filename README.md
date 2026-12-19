@@ -15,3 +15,68 @@ TODO:
 8. Testing
 9. Documentation
 10. Upload your awesome diagram to README!
+
+
+
+
+
+# SAM Speech Service
+## Overview
+The modular speech service will be used with ViVE's SAM chatbot to provide speech recognition and speech synthesis capabilities through an unified API. The speech service will be deployed on premise to ensure privacy.
+## Features
+- Speech-to-text transcription
+- Text-to-Speech synthesis
+- Unified REST API
+- Docker-based deployment
+## Technology Stack
+| Component | Technology|
+|---|---|
+|Language|Python|
+|API framework| FastAPI|
+|STT|NVIDIA Parakeet|
+|TTS|Kokoro|
+|Containerization|Docker|
+|Testing|Pytest|
+## Architecture
+The speech service follows a modular monolith architecture, with a unified FastAPI application and independent STT and TTS modules deployed within a single Docker container.
+
+**-- ADD DIAGRAM HERE LATER --**
+
+For detailed system design, component responsibilities, data flow, and architectural decisions, see the 
+[Architecture Documentation](docs/architecture.md).
+
+## Prerequisites
+### Local Development
+- Python
+- Git
+### Containerized Deployment
+- Docker
+- Docker compose
+## Local Development
+Create and activate a Python virtual environment:
+
+```
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+Install project dependencies:
+```
+python -m pip install -r requirements.txt
+```
+## Running with Docker
+Startup command:
+```
+docker compose up --build
+```
+
+## API Endpoints
+For the proposed API endpoints and request/resopnse format, see the
+[API Design](docs/architecture.md#api-design) section.
+
+## Contributing
+- Follow Conventional Commits.
+- Use feature branches and PRs for major changes.
+- Include unit tests with implementation changes.
+- Use Google-style docstrings for important modules and complex functions.
+- Include Python type hints.
